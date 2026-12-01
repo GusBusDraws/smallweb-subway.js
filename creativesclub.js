@@ -58,7 +58,12 @@ let DATA_creativesclub = [
     "title" : "Art",
     "url"   : "www.stephaniediederich.com/",
     "owner" : "Stephanie Diederich"
-  }
+  },
+  {
+    "title" : "slaton.info",
+    "url"   : "https://slaton.info/",
+    "owner" : "Slaton Spangler"
+  },
 ]
 
 
