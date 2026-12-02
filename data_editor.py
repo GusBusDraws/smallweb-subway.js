@@ -125,7 +125,7 @@ def main():
     )
     data.add_nonstation_node(x=450, y=325)
     # data.shift(y=50)
-    data.save_json(path="data.json")
+    data.save_json(path="edited-data.json")
     # data.print_json()
 
 
