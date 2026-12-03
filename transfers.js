@@ -1,3 +1,204 @@
+  ////////////////////////////
+ // Zines x Creatives Club //
+////////////////////////////
+
+class Webring_zines_creativesclub extends HTMLElement {
+  constructor() {
+    super()
+    this.attachShadow({ mode: "open" })
+    this.shadowRoot.appendChild(template_zines_creativesclub.content.cloneNode(true));
+  }
+}
+
+let template_zines_creativesclub = document.createElement("template");
+customElements.define('smallweb-subway-zines_creativesclub', Webring_zines_creativesclub);
+insertWidget_zines_creativesclub();
+
+function insertWidget_zines_creativesclub() {
+  template_zines_creativesclub.innerHTML = `
+    <div class="webring_zines_creativesclub">
+      <h3>The Smallweb Subway</h3>
+      <div>
+        <div class="lines">
+          <div>
+            <button id="tri-left_zines" onclick="goToPrev_zines()"></button>
+            <div id="line_zines">
+            </div>
+            <button id="tri-right_zines" onclick="goToNext_zines()"></button>
+          </div>
+          <div>
+            <button id="tri-left_creativesclub" onclick="goToPrev_creativesclub()"></button>
+            <div id="line_creativesclub">
+            </div>
+            <button id="tri-right_creativesclub" onclick="goToNext_creativesclub()"></button>
+          </div>
+        </div>
+        <div class="station">
+          <div id="outer-black">
+            <div id="outer-white">
+              <div id="inner-black">
+                <div id="inner-white"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p>
+        Zines & Creatives Club Lines
+      </p>
+    </div>
+
+    <style>
+      .webring_zines_creativesclub {
+        width: 100%;
+        height: auto;
+      }
+      .webring_zines_creativesclub > div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+      .lines {
+        position: absolute;
+      }
+      .lines > div {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        justify-content: center;
+      }
+      .station {
+        z-index: 1;
+      }
+      h3 {
+        text-align: center;
+        margin-bottom: 10px;
+        padding-top: 10px;
+      }
+      p {
+        text-align: center;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        padding-bottom: 10px;
+      }
+
+      /*********/
+      /* Zines */
+      /*********/
+      #tri-left_zines {
+        width: 0;
+        height: 0;
+        background: none;
+        border-top: 10px solid transparent;
+        border-left: none;
+        border-right: 20px solid #0077c0;
+        border-bottom: 10px solid transparent;
+        outline: none;
+        cursor: pointer;
+      }
+      #tri-left_zines:hover {
+        border-top: 10px solid transparent;
+        border-left: none;
+        border-right: 20px solid black;
+        border-bottom: 10px solid transparent;
+      }
+      #tri-right_zines {
+        width: 0;
+        height: 0;
+        background: none;
+        border-top: 10px solid transparent;
+        border-left: 20px solid #0077c0;
+        border-right: none;
+        border-bottom: 10px solid transparent;
+        cursor: pointer;
+      }
+      #tri-right_zines:hover {
+        border-top: 10px solid transparent;
+        border-left: 20px solid black;
+        border-right: none;
+        border-bottom: 10px solid transparent;
+      }
+      #line_zines {
+        width: 120px;
+        height: 20px;
+        background: #0077c0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      /******************/
+      /* Creatives Club */
+      /******************/
+
+      #tri-left_creativesclub {
+        width: 0;
+        height: 0;
+        background: none;
+        border-top: 10px solid transparent;
+        border-left: none;
+        border-right: 20px solid #fad447;
+        border-bottom: 10px solid transparent;
+        outline: none;
+        cursor: pointer;
+      }
+      #tri-left_creativesclub:hover {
+        border-top: 10px solid transparent;
+        border-left: none;
+        border-right: 20px solid black;
+        border-bottom: 10px solid transparent;
+      }
+      #tri-right_creativesclub {
+        width: 0;
+        height: 0;
+        background: none;
+        border-top: 10px solid transparent;
+        border-left: 20px solid #fad447;
+        border-right: none;
+        border-bottom: 10px solid transparent;
+        cursor: pointer;
+      }
+      #tri-right_creativesclub:hover {
+        border-top: 10px solid transparent;
+        border-left: 20px solid black;
+        border-right: none;
+        border-bottom: 10px solid transparent;
+      }
+      #line_creativesclub {
+        width: 120px;
+        height: 20px;
+        background: #fad447;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      #inner-black {
+        width: 40px;
+        height: 40px;
+        background: black;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #inner-white {
+        width: 20px;
+        height: 20px;
+        background: white;
+        border-radius: 50%;
+      }
+    </style>
+  `;
+}
+
+// -----------------------------------------------------------------------------
+
+  /////////////////////
+ // Central Station //
+/////////////////////
+
 class Webring_central extends HTMLElement {
   constructor() {
     super()
@@ -387,197 +588,6 @@ function insertWidget_central() {
         align-items: center;
         justify-content: center;
       }
-      #inner-black {
-        width: 40px;
-        height: 40px;
-        background: black;
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-      }
-      #inner-white {
-        width: 20px;
-        height: 20px;
-        background: white;
-        border-radius: 50%;
-      }
-    </style>
-  `;
-}
-
-class Webring_zines_creativesclub extends HTMLElement {
-  constructor() {
-    super()
-    this.attachShadow({ mode: "open" })
-    this.shadowRoot.appendChild(template_zines_creativesclub.content.cloneNode(true));
-  }
-}
-
-let template_zines_creativesclub = document.createElement("template");
-customElements.define('smallweb-subway-zines_creativesclub', Webring_zines_creativesclub);
-insertWidget_zines_creativesclub();
-
-function insertWidget_zines_creativesclub() {
-  template_zines_creativesclub.innerHTML = `
-    <div class="webring_zines_creativesclub">
-      <h3>The Smallweb Subway</h3>
-      <div>
-        <div class="lines">
-          <div>
-            <button id="tri-left_zines" onclick="goToPrev_zines()"></button>
-            <div id="line_zines">
-            </div>
-            <button id="tri-right_zines" onclick="goToNext_zines()"></button>
-          </div>
-          <div>
-            <button id="tri-left_creativesclub" onclick="goToPrev_creativesclub()"></button>
-            <div id="line_creativesclub">
-            </div>
-            <button id="tri-right_creativesclub" onclick="goToNext_creativesclub()"></button>
-          </div>
-        </div>
-        <div class="station">
-          <div id="outer-black">
-            <div id="outer-white">
-              <div id="inner-black">
-                <div id="inner-white"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <p>
-        Zines & Creatives Club Lines
-      </p>
-    </div>
-
-    <style>
-      .webring_zines_creativesclub {
-        width: 100%;
-        height: auto;
-      }
-      .webring_zines_creativesclub > div {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        position: relative;
-      }
-      .lines {
-        position: absolute;
-      }
-      .lines > div {
-        display: flex;
-        gap: 20px;
-        align-items: center;
-        justify-content: center;
-      }
-      .station {
-        z-index: 1;
-      }
-      h3 {
-        text-align: center;
-        margin-bottom: 10px;
-        padding-top: 10px;
-      }
-      p {
-        text-align: center;
-        margin-top: 10px;
-        margin-bottom: 10px;
-        padding-bottom: 10px;
-      }
-
-      /*********/
-      /* Zines */
-      /*********/
-      #tri-left_zines {
-        width: 0;
-        height: 0;
-        background: none;
-        border-top: 10px solid transparent;
-        border-left: none;
-        border-right: 20px solid #0077c0;
-        border-bottom: 10px solid transparent;
-        outline: none;
-        cursor: pointer;
-      }
-      #tri-left_zines:hover {
-        border-top: 10px solid transparent;
-        border-left: none;
-        border-right: 20px solid black;
-        border-bottom: 10px solid transparent;
-      }
-      #tri-right_zines {
-        width: 0;
-        height: 0;
-        background: none;
-        border-top: 10px solid transparent;
-        border-left: 20px solid #0077c0;
-        border-right: none;
-        border-bottom: 10px solid transparent;
-        cursor: pointer;
-      }
-      #tri-right_zines:hover {
-        border-top: 10px solid transparent;
-        border-left: 20px solid black;
-        border-right: none;
-        border-bottom: 10px solid transparent;
-      }
-      #line_zines {
-        width: 120px;
-        height: 20px;
-        background: #0077c0;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-      }
-
-      /******************/
-      /* Creatives Club */
-      /******************/
-
-      #tri-left_creativesclub {
-        width: 0;
-        height: 0;
-        background: none;
-        border-top: 10px solid transparent;
-        border-left: none;
-        border-right: 20px solid #fad447;
-        border-bottom: 10px solid transparent;
-        outline: none;
-        cursor: pointer;
-      }
-      #tri-left_creativesclub:hover {
-        border-top: 10px solid transparent;
-        border-left: none;
-        border-right: 20px solid black;
-        border-bottom: 10px solid transparent;
-      }
-      #tri-right_creativesclub {
-        width: 0;
-        height: 0;
-        background: none;
-        border-top: 10px solid transparent;
-        border-left: 20px solid #fad447;
-        border-right: none;
-        border-bottom: 10px solid transparent;
-        cursor: pointer;
-      }
-      #tri-right_creativesclub:hover {
-        border-top: 10px solid transparent;
-        border-left: 20px solid black;
-        border-right: none;
-        border-bottom: 10px solid transparent;
-      }
-      #line_creativesclub {
-        width: 120px;
-        height: 20px;
-        background: #fad447;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-      }
-
       #inner-black {
         width: 40px;
         height: 40px;
