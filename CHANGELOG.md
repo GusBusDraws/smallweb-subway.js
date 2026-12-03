@@ -5,6 +5,7 @@
 - Refactor `data_editor.py`, especially adding new nodes
 - Add [gemmiewow.com](https://gemmiewow.com) and [gutterghostt.neocities.org](gutterghostt.neocities.org/pages/links) to DC Line
 - Add [mylittlebraindump.neocities.org](https://mylittlebraindump.neocities.org/aboutme) to Poetry Line
+- Add screenshot on `p` key when in edit mode
 
 ## 2026-12-02
 - Add Zines x Creatives Club transfer widget
