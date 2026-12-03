@@ -7,6 +7,7 @@
 - Add [mylittlebraindump.neocities.org](https://mylittlebraindump.neocities.org/aboutme) to Poetry Line
 - Add screenshot on `p` key when in edit mode
 - Re-add [thebogquest.com](https://thebogquest.com/) to the Comics Line
+- Clean up gaps between some lines on map
 
 ## 2026-12-02
 - Add Zines x Creatives Club transfer widget
