@@ -1,5 +1,9 @@
 # Change Log
 
+## 2026-12-02
+- Add Zines x Creatives Club transfer widget
+- Rename `central.js` -> `transers.js`
+
 ## 2026-11-10
 - Temporarily remove one overlapping station while slight offset is investigated
 - Fix bug preventing Cushbomb Zines from appearing on map upon hover
