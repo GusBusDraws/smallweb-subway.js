@@ -1,4 +1,4 @@
-let editMode = false;
+let editMode = true;
 let printMousePosition = editMode;
 let data;
 let dataWidth = 1200;
@@ -34,7 +34,8 @@ function formatInfoFromLineJS(infoArr) {
 }
 
 function preload() {
-  data = loadJSON("https://gusbus.space/smallweb-subway.js/map-data.json");
+  // data = loadJSON("https://gusbus.space/smallweb-subway.js/map-data.json");
+  data = loadJSON("./map-data.json");
 }
 
 function setup() {
