@@ -35,6 +35,11 @@ let DATA_comics = [
     "owner" : "Pigeon"
   },
   {
+    "title" : "The Bog Quest",
+    "url"   : "thebogquest.com/",
+    "owner" : "San"
+  },
+  {
     "title" : "Long Gone Legend",
     "url"   : "burkespoint.net/lgl/",
     "owner" : "hal"
@@ -103,7 +108,7 @@ let DATA_comics = [
     "title" : "Friction Comic",
     "url"   : "frictioncomic.com/home",
     "owner" : "Jack"
-  }
+  },
 ]
 
 

@@ -187,14 +187,14 @@
     },
     "cx06": {
       "x": 80.8,
-      "y": 480.8,
+      "y": 505.8,
       "name": "cx06",
       "line": "cx",
       "is_station": 0
     },
     "cx07": {
       "x": 80.8,
-      "y": 430.8,
+      "y": 455.8,
       "name": "cx07",
       "line": "cx",
       "title": "The Iron Ragdoll",
@@ -208,31 +208,32 @@
       "is_station": 0
     },
     "cx09": {
-      "x": 128.4,
-      "y": 328.3999999999999,
+      "x": 130.8,
+      "y": 330.8,
       "name": "cx09",
       "line": "cx",
       "title": "Redux",
       "is_station": 1
     },
     "cx10": {
-      "x": 203.4,
-      "y": 253.3999999999999,
+      "x": 180.8,
+      "y": 280.8,
       "name": "cx10",
       "line": "cx",
       "title": "My Comics",
       "is_station": 1
     },
     "cx11": {
-      "x": 228.39999999999995,
-      "y": 228.4000000000001,
+      "x": 230.8,
+      "y": 230.8,
       "name": "cx11",
       "line": "cx",
-      "is_station": 0
+      "title": "The Bog Quest",
+      "is_station": 1
     },
     "cx12": {
-      "x": 253.39999999999995,
-      "y": 203.40000000000003,
+      "x": 255.8,
+      "y": 205.8,
       "name": "cx12",
       "line": "cx",
       "is_station": 0
