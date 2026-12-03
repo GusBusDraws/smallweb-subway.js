@@ -25,7 +25,7 @@ let DATA_creativesclub = [
   //   "owner" : "Jenny Jantzen"
   // },
   {
-    "title" : "Thunderbird Café Station",
+    "title" : "Thunderbird Cafe Station",
     "url"   : "thunderbird.cafe/webtiles/station/",
     "owner" : "Nathan"
   },
