@@ -527,54 +527,62 @@
       "is_station": 0
     },
     "dc15": {
-      "x": 450,
+      "x": 325,
       "y": 325,
       "name": "dc15",
+      "line": "dc",
+      "title": "GUTTERGHOSTT",
+      "is_station": 1
+    },
+    "dc16": {
+      "x": 450,
+      "y": 325,
+      "name": "dc16",
       "line": "dc",
       "title": "Honora's web garden",
       "is_station": 1
     },
-    "dc16": {
+    "dc17": {
       "x": 525,
       "y": 325,
-      "name": "dc16",
+      "name": "dc17",
       "line": "dc",
       "title": "Gus's Scifi Gallery",
       "is_station": 1
     },
-    "dc17": {
+    "dc18": {
       "x": 600,
       "y": 400,
-      "name": "dc17",
+      "name": "dc18",
       "line": "dc",
       "is_station": 0
     },
-    "dc18": {
+    "dc19": {
       "x": 650,
       "y": 400,
-      "name": "dc18",
+      "name": "dc19",
       "line": "dc",
       "title": "The Magic Pencil",
       "is_station": 1
     },
-    "dc19": {
+    "dc20": {
       "x": 700,
       "y": 400,
-      "name": "dc19",
-      "line": "dc",
-      "is_station": 0
-    },
-    "dc20": {
-      "x": 750,
-      "y": 450,
       "name": "dc20",
       "line": "dc",
       "is_station": 0
     },
     "dc21": {
       "x": 750,
-      "y": 500,
+      "y": 450,
       "name": "dc21",
+      "line": "dc",
+      "is_station": 0
+    },
+    "dc22": {
+      "x": 750,
+      "y": 500,
+      "name": "dc22",
       "line": "dc",
       "title": "DoodleBot",
       "is_station": 1,
@@ -1525,6 +1533,12 @@
     {
       "dc": [
         "dc21",
+        "dc22"
+      ]
+    },
+    {
+      "dc": [
+        "dc22",
         "dc00"
       ]
     },
