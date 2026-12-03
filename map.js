@@ -34,8 +34,11 @@ function formatInfoFromLineJS(infoArr) {
 }
 
 function preload() {
-  data = loadJSON("https://gusbus.space/smallweb-subway.js/map-data.json");
-  // data = loadJSON("./map-data.json");
+  if (editMode) {
+    data = loadJSON("./map-data.json");
+  } else {
+    data = loadJSON("https://gusbus.space/smallweb-subway.js/map-data.json");
+  }
 }
 
 function setup() {
