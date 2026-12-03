@@ -35,6 +35,11 @@ let DATA_creativesclub = [
     "owner" : "vita"
   },
   {
+    "title" : "slaton.info",
+    "url"   : "slaton.info/",
+    "owner" : "Slaton Spangler"
+  },
+  {
     "title" : "UR LOCAL CYBORG",
     "url"   : "seenby.urlocalcyb.org/",
     "owner" : "Caroline"
@@ -58,11 +63,6 @@ let DATA_creativesclub = [
     "title" : "Art",
     "url"   : "www.stephaniediederich.com/",
     "owner" : "Stephanie Diederich"
-  },
-  {
-    "title" : "slaton.info",
-    "url"   : "https://slaton.info/",
-    "owner" : "Slaton Spangler"
   },
 ]
 
