@@ -8,6 +8,7 @@
 - Add screenshot on `p` key when in edit mode
 - Re-add [thebogquest.com](https://thebogquest.com/) to the Comics Line
 - Clean up gaps between some lines on map
+- Update Ether's link on the Zines Line
 
 ## 2026-12-02
 - Add Zines x Creatives Club transfer widget

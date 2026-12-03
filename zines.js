@@ -46,9 +46,9 @@ let DATA_zines = [
   },
   {
     "title" : "Ether",
-    "url"   : "ethersent.neocities.org/",
+    "url"   : "ethersent.art/",
     "owner" : "Emil Aisling"
-  }
+  },
 ]
 
 
