@@ -15,6 +15,11 @@ let DATA_doodlecrew = [
     "owner" : "uuupah"
   },
   {
+    "title" : "Aero Art Site",
+    "url"   : "gemmiewow.com/",
+    "owner" : "Gemmie"
+  },
+  {
     "title" : "s0mewhy/art",
     "url"   : "s0mewhy.neocities.org/",
     "owner" : "s0mewhy"

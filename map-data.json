@@ -159,25 +159,24 @@
       "y": 580.8,
       "name": "cx02",
       "line": "cx",
-      "title": "slime pond comics",
-      "is_station": 1,
-      "station_offset_x": 1
+      "title": "Trailerparkia",
+      "is_station": 1
     },
     "cx03": {
       "x": 280.8,
       "y": 580.8,
       "name": "cx03",
       "line": "cx",
-      "title": "Trailerparkia",
-      "is_station": 1
+      "title": "slime pond comics",
+      "is_station": 1,
+      "station_offset_x": 1
     },
     "cx04": {
       "x": 178.40000000000003,
       "y": 578.3999999999999,
       "name": "cx04",
       "line": "cx",
-      "title": "The Iron Ragdoll",
-      "is_station": 1
+      "is_station": 0
     },
     "cx05": {
       "x": 128.4,
@@ -198,8 +197,8 @@
       "y": 453.39999999999986,
       "name": "cx07",
       "line": "cx",
-      "title": "The Bog Quest",
-      "is_station": 0
+      "title": "The Iron Ragdoll",
+      "is_station": 1
     },
     "cx08": {
       "x": 78.4,
@@ -479,7 +478,8 @@
       "y": 700,
       "name": "dc08",
       "line": "dc",
-      "is_station": 0
+      "title": "Aero Art Site",
+      "is_station": 1
     },
     "dc09": {
       "x": 225,

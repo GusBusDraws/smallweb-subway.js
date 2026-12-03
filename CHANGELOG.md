@@ -3,6 +3,7 @@
 ## 2026-12-03
 - Add [slaton.info](https://slaton.info/) to CC and Zines Lines
 - Refactor `data_editor.py`, especially adding new nodes
+- Add [gemmiewow.com](https://gemmiewow.com) to DC Line
 
 ## 2026-12-02
 - Add Zines x Creatives Club transfer widget
