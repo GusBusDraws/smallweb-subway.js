@@ -44,6 +44,11 @@ let DATA_poetry = [
     "url"   : "greycloak.neocities.org/writings",
     "owner" : "greycloak"
   },
+  {
+    "title" : "my little brain dump",
+    "url"   : "mylittlebraindump.neocities.org/aboutme",
+    "owner" : "cassie"
+  },
   // {
   //   "title" : "teeth.dog",
   //   "url"   : "teeth.dog/mywork",

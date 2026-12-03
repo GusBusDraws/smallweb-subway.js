@@ -44,7 +44,7 @@ function setup() {
     let canvas = createCanvas(dataWidth, dataHeight);
     canvas.parent('map')
     lineWidth = width * 0.016;
-    gridSize = width * 0.03;
+    gridSize = 25;
     fontSize = lineWidth;
   } else {
     let mapDivWidth = canvasDiv.offsetWidth;
@@ -137,6 +137,22 @@ function applyNodePositionOffsets(name) {
   nodes[name].x = nodes[name].x + x_offset;
   let y_offset = lines[nodes[name].line].y_offset * lineWidth;
   nodes[name].y = nodes[name].y + y_offset;
+}
+
+function unApplyNodePositionOffsets(name) {
+  // Dividing by sqrt(2) accounts for hypotenuse to squeeze adjacent lines together
+  if (nodes[name].x_adjust) {
+    nodes[name].x = nodes[name].x - nodes[name].x_adjust * lineWidth/sqrt(2);
+  }
+  if (nodes[name].y_adjust) {
+    nodes[name].y = nodes[name].y - nodes[name].y_adjust * lineWidth/sqrt(2);
+  }
+
+  // Apply line offsets
+  let x_offset = lines[nodes[name].line].x_offset * lineWidth;
+  nodes[name].x = nodes[name].x - x_offset;
+  let y_offset = lines[nodes[name].line].y_offset * lineWidth;
+  nodes[name].y = nodes[name].y - y_offset;
 }
 
 function drawLines() {
@@ -467,13 +483,6 @@ function getStationDisplayY(name) {
   return y
 }
 
-function keyPressed() {
-  if (key == "s" && editMode) {
-    print("Saving data...");
-    saveJSON(data);
-  }
-}
-
 // Enable dragging if mouse is intersecting w/ a circle
 function mousePressed() {
   // Check if mouse is within a circle
@@ -539,4 +548,15 @@ function drawMouseCoords() {
   textAlign(RIGHT, CENTER);
   textSize(fontSize);
   text(`${round(mouseX)}, ${round(mouseY)}`, mouseX - gap, mouseY + gap)
+}
+
+function keyPressed() {
+  if (key == "s" && editMode) {
+    print("Saving data...");
+    saveJSON(data, "map-data.json");
+  }
+  if (key == "p" && editMode) {
+    print("Saving data...");
+    save("smallweb-subway.png");
+  }
 }
