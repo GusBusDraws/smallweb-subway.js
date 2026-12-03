@@ -132,9 +132,9 @@ class NewData():
 
 def main():
     data = NewData(data_path="map-data.json")
-    ref = data.get_name_from_title(line="dc", title="varve's art gallery")
+    ref = data.get_name_from_title(line="po", title="greycloak's website")
     name = data.get_name_by_ref(ref, add=1)
-    data.add_node(after=name, x=325, y=325)
+    data.add_node(after=name, x=425, y=500)
     # data.shift(x=-25)
     data.save_json(path="map-data.json")
     # data.print_json()
