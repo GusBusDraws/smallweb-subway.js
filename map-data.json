@@ -60,7 +60,7 @@
       "y": 425,
       "name": "cc07",
       "line": "cc",
-      "title": "Thunderbird Café Station",
+      "title": "Thunderbird CafÃ© Station",
       "is_station": 1
     },
     "cc08": {
@@ -460,114 +460,121 @@
       "is_station": 1
     },
     "dc06": {
-      "x": 375,
+      "x": 450,
       "y": 800,
       "name": "dc06",
-      "line": "dc",
-      "is_station": 0
-    },
-    "dc07": {
-      "x": 275,
-      "y": 700,
-      "name": "dc07",
       "line": "dc",
       "title": "s0mewhy/art",
       "is_station": 1
     },
+    "dc07": {
+      "x": 400,
+      "y": 800,
+      "name": "dc07",
+      "line": "dc",
+      "is_station": 0
+    },
     "dc08": {
-      "x": 250,
-      "y": 675,
+      "x": 300,
+      "y": 700,
       "name": "dc08",
       "line": "dc",
       "is_station": 0
     },
     "dc09": {
       "x": 250,
-      "y": 575,
+      "y": 650,
       "name": "dc09",
       "line": "dc",
-      "title": "slime pond comics",
       "is_station": 0
     },
     "dc10": {
       "x": 250,
-      "y": 500,
+      "y": 575,
       "name": "dc10",
+      "line": "dc",
+      "title": "slime pond comics",
+      "is_station": 0
+    },
+    "dc11": {
+      "x": 250,
+      "y": 500,
+      "name": "dc11",
       "line": "dc",
       "title": "Marcy Chow Doodles",
       "is_station": 1
     },
-    "dc11": {
+    "dc12": {
       "x": 250,
       "y": 375,
-      "name": "dc11",
+      "name": "dc12",
       "line": "dc",
       "is_station": 0
     },
-    "dc12": {
+    "dc13": {
       "x": 275,
       "y": 350,
-      "name": "dc12",
+      "name": "dc13",
       "line": "dc",
       "title": "varve's art gallery",
       "is_station": 1
     },
-    "dc13": {
+    "dc14": {
       "x": 300,
       "y": 325,
-      "name": "dc13",
+      "name": "dc14",
       "line": "dc",
       "is_station": 0
     },
-    "dc14": {
+    "dc15": {
       "x": 475,
       "y": 325,
-      "name": "dc14",
+      "name": "dc15",
       "line": "dc",
       "title": "Honora's web garden",
       "is_station": 1
     },
-    "dc15": {
+    "dc16": {
       "x": 550,
       "y": 325,
-      "name": "dc15",
+      "name": "dc16",
       "line": "dc",
       "title": "Gus's Scifi Gallery",
       "is_station": 1
     },
-    "dc16": {
+    "dc17": {
       "x": 625,
       "y": 400,
-      "name": "dc16",
+      "name": "dc17",
       "line": "dc",
       "is_station": 0
     },
-    "dc17": {
+    "dc18": {
       "x": 675,
       "y": 400,
-      "name": "dc17",
+      "name": "dc18",
       "line": "dc",
       "title": "The Magic Pencil",
       "is_station": 1
     },
-    "dc18": {
+    "dc19": {
       "x": 725,
       "y": 400,
-      "name": "dc18",
-      "line": "dc",
-      "is_station": 0
-    },
-    "dc19": {
-      "x": 775,
-      "y": 450,
       "name": "dc19",
       "line": "dc",
       "is_station": 0
     },
     "dc20": {
       "x": 775,
-      "y": 500,
+      "y": 450,
       "name": "dc20",
+      "line": "dc",
+      "is_station": 0
+    },
+    "dc21": {
+      "x": 775,
+      "y": 500,
+      "name": "dc21",
       "line": "dc",
       "title": "DoodleBot",
       "is_station": 1,
@@ -620,7 +627,7 @@
       "is_station": 0
     },
     "po06": {
-      "x": 430.8,
+      "x": 430.79999999999995,
       "y": 755.8,
       "name": "po06",
       "line": "po",
@@ -1512,6 +1519,12 @@
     {
       "dc": [
         "dc20",
+        "dc21"
+      ]
+    },
+    {
+      "dc": [
+        "dc21",
         "dc00"
       ]
     },
