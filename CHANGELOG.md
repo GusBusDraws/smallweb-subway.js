@@ -1,5 +1,8 @@
 # Change Log
 
+## 2026-12-03
+- Add [slaton.info](https://slaton.info/) to CC and Zines Lines
+
 ## 2026-12-02
 - Add Zines x Creatives Club transfer widget
 - Rename `central.js` -> `transers.js`

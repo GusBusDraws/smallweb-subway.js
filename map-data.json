@@ -83,8 +83,9 @@
       "y": 600,
       "name": "cc10",
       "line": "cc",
-      "title": "UR LOCAL CYBORG",
-      "is_station": 1
+      "title": "slaton.info",
+      "is_station": 1,
+      "station_offset_y": 1
     },
     "cc11": {
       "x": 1069.2,
@@ -105,7 +106,8 @@
       "y": 700,
       "name": "cc13",
       "line": "cc",
-      "is_station": 0
+      "title": "UR LOCAL CYBORG",
+      "is_station": 1
     },
     "cc14": {
       "x": 896.6000000000001,
@@ -465,8 +467,8 @@
       "is_station": 0
     },
     "dc07": {
-      "x": 300,
-      "y": 725,
+      "x": 275,
+      "y": 700,
       "name": "dc07",
       "line": "dc",
       "title": "s0mewhy/art",
@@ -618,14 +620,14 @@
       "is_station": 0
     },
     "po06": {
-      "x": 428.4,
-      "y": 753.3999999999999,
+      "x": 430.8,
+      "y": 755.8,
       "name": "po06",
       "line": "po",
       "is_station": 0
     },
     "po07": {
-      "x": 380.8,
+      "x": 255.8,
       "y": 755.8,
       "name": "po07",
       "line": "po",
@@ -633,8 +635,8 @@
       "is_station": 1
     },
     "po08": {
-      "x": 203.40000000000003,
-      "y": 753.3999999999999,
+      "x": 205.8,
+      "y": 755.8,
       "name": "po08",
       "line": "po",
       "is_station": 0
