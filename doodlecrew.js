@@ -15,9 +15,14 @@ let DATA_doodlecrew = [
     "owner" : "uuupah"
   },
   {
-    "title" : "Honora's web garden",
-    "url"   : "honora.neocities.org/about",
-    "owner" : "Honora"
+    "title" : "Aero Art Site",
+    "url"   : "gemmiewow.com/",
+    "owner" : "Gemmie"
+  },
+  {
+    "title" : "s0mewhy/art",
+    "url"   : "s0mewhy.neocities.org/",
+    "owner" : "s0mewhy"
   },
   {
     "title" : "slime pond comics",
@@ -33,6 +38,16 @@ let DATA_doodlecrew = [
     "title" : "varve's art gallery",
     "url"   : "www.write-on.org/art/",
     "owner" : "varve"
+  },
+  {
+    "title" : "GUTTERGHOSTT",
+    "url"   : "gutterghostt.neocities.org/pages/links",
+    "owner" : "Ghostt"
+  },
+  {
+    "title" : "Honora's web garden",
+    "url"   : "honora.neocities.org/about",
+    "owner" : "Honora"
   },
   {
     "title" : "Gus's Scifi Gallery",

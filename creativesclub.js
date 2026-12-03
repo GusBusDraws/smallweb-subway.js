@@ -19,15 +19,25 @@ let DATA_creativesclub = [
     "url"   : "www.yukiclarke.com/home/",
     "owner" : "Yuki Clarke"
   },
+  // {
+  //   "title" : "poetry, music, zines, and more!",
+  //   "url"   : "jenniferjantzen.com/",
+  //   "owner" : "Jenny Jantzen"
+  // },
   {
-    "title" : "poetry, music, zines, and more!",
-    "url"   : "jenniferjantzen.com/",
-    "owner" : "Jenny Jantzen"
+    "title" : "Thunderbird Cafe Station",
+    "url"   : "thunderbird.cafe/webtiles/station/",
+    "owner" : "Nathan"
   },
   {
     "title" : "haystack blog and oddities",
     "url"   : "thatoddhaystack.neocities.org/",
     "owner" : "vita"
+  },
+  {
+    "title" : "slaton.info",
+    "url"   : "slaton.info/",
+    "owner" : "Slaton Spangler"
   },
   {
     "title" : "UR LOCAL CYBORG",
@@ -53,7 +63,7 @@ let DATA_creativesclub = [
     "title" : "Art",
     "url"   : "www.stephaniediederich.com/",
     "owner" : "Stephanie Diederich"
-  }
+  },
 ]
 
 
