@@ -10,6 +10,11 @@ let DATA_zines = [
     "owner" : "Julio Dominguez"
   },
   {
+    "title" : "slaton.info",
+    "url"   : "slaton.info/",
+    "owner" : "Slaton Spangler"
+  },
+  {
     "title" : "Sheryl's Momzines",
     "url"   : "sherylvernon.neocities.org/",
     "owner" : "Sheryl Vernon"
