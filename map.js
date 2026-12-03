@@ -1,4 +1,4 @@
-let editMode = true;
+let editMode = false;
 let printMousePosition = editMode;
 let data;
 let dataWidth = 1200;
@@ -34,8 +34,8 @@ function formatInfoFromLineJS(infoArr) {
 }
 
 function preload() {
-  // data = loadJSON("https://gusbus.space/smallweb-subway.js/map-data.json");
-  data = loadJSON("./map-data.json");
+  data = loadJSON("https://gusbus.space/smallweb-subway.js/map-data.json");
+  // data = loadJSON("./map-data.json");
 }
 
 function setup() {
@@ -43,9 +43,9 @@ function setup() {
   if (editMode) {
     let canvas = createCanvas(dataWidth, dataHeight);
     canvas.parent('map')
-    lineWidth = 15;
-    gridSize = 25;
-    fontSize = lineWidth * 1.2;
+    lineWidth = width * 0.016;
+    gridSize = width * 0.03;
+    fontSize = lineWidth;
   } else {
     let mapDivWidth = canvasDiv.offsetWidth;
     let canvas = createCanvas(mapDivWidth, mapDivWidth * 0.75);
