@@ -9,6 +9,7 @@
 - Re-add [thebogquest.com](https://thebogquest.com/) to the Comics Line
 - Clean up gaps between some lines on map
 - Update Ether's link on the Zines Line
+- Update widgets to include the line name in a colored button below the graphic and make the title a link to the map
 
 ## 2026-12-02
 - Add Zines x Creatives Club transfer widget

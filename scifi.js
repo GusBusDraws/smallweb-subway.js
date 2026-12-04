@@ -141,10 +141,15 @@ function goToNext_scifi() {
   }
 }
 
+function goTo_scifi() {
+  // The leading '//' treats the link as an external site, even without "https:"
+  window.open('//gusbus.space/smallweb-subway/scifi')
+}
+
 function insertWidget_scifi() {
   template_scifi.innerHTML = `
     <div class="webring_scifi">
-      <h3>The Smallweb Subway</h3>
+      <h3><a href="//gusbus.space/smallweb-subway" target="_blank">The Smallweb Subway</a></h3>
       <div>
         <button id="tri-left_scifi" onclick="goToPrev_scifi()"></button>
         <div id="line">
@@ -154,9 +159,9 @@ function insertWidget_scifi() {
         </div>
         <button id="tri-right_scifi" onclick="goToNext_scifi()"></button>
       </div>
-      <p>
-        Scifi Line: Sites with original science fiction work.
-      </p>
+      <div>
+        <button id="label_scifi" onclick="goTo_scifi()">Scifi</button>
+      </div>
     </div>
 
     <style>
@@ -236,6 +241,23 @@ function insertWidget_scifi() {
         height: 20px;
         background: white;
         border-radius: 50%;
+      }
+      #label_scifi {
+        margin-top: 10px;
+        width: 100px;
+        height: 30px;
+        border-radius: 15px;
+        background: #A1A3A1;
+        color: black;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #label_scifi:hover {
+        background: black;
+        color: white;
+        cursor: pointer;
       }
     </style>
   `;

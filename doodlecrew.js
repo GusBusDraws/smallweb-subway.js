@@ -151,10 +151,15 @@ function goToNext_doodlecrew() {
   location.href = '//' + DATA_doodlecrew[nextSiteIndex_doodlecrew].url
 }
 
+function goTo_doodlecrew() {
+  // The leading '//' treats the link as an external site, even without "https:"
+  window.open('//gusbus.space/smallweb-subway/doodlecrew')
+}
+
 function insertWidget_doodlecrew() {
   template_doodlecrew.innerHTML = `
     <div class="webring_doodlecrew">
-      <h3>The Smallweb Subway</h3>
+      <h3><a href="//gusbus.space/smallweb-subway" target="_blank">The Smallweb Subway</a></h3>
       <div>
         <button id="tri-left" onclick="goToPrev_doodlecrew()"></button>
         <div id="line">
@@ -164,9 +169,9 @@ function insertWidget_doodlecrew() {
         </div>
         <button id="tri-right" onclick="goToNext_doodlecrew()"></button>
       </div>
-      <p>
-        Green Line: Sites from artists of the Doodle Crew Discord server.
-      </p>
+      <div>
+        <button id="label_doodlecrew" onclick="goTo_doodlecrew()" title="Miscellaneous artists' sites and sites of members of the Doodle Crew Discord server">Artists</button>
+      </div>
     </div>
 
     <style>
@@ -246,6 +251,23 @@ function insertWidget_doodlecrew() {
         height: 20px;
         background: white;
         border-radius: 50%;
+      }
+      #label_doodlecrew {
+        margin-top: 10px;
+        width: 100px;
+        height: 30px;
+        border-radius: 15px;
+        background: #25b233;
+        color: black;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #label_doodlecrew:hover {
+        background: black;
+        color: white;
+        cursor: pointer;
       }
     </style>
   `;

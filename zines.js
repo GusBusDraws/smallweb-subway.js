@@ -136,10 +136,21 @@ function goToNext_zines() {
   }
 }
 
+function goTo_map() {
+  // The leading '//' treats the link as an external site, even without "https:"
+  window.open('//gusbus.space/smallweb-subway')
+}
+
+function goTo_zines() {
+  // The leading '//' treats the link as an external site, even without "https:"
+  window.open('//gusbus.space/smallweb-subway/zines')
+}
+
+        // <button id="label_map" onclick="goTo_map()">View Map</button>
 function insertWidget_zines() {
   template_zines.innerHTML = `
     <div class="webring_zines">
-      <h3>The Smallweb Subway</h3>
+      <h3><a href="//gusbus.space/smallweb-subway" target="_blank">The Smallweb Subway</a></h3>
       <div>
         <button id="tri-left_zines" onclick="goToPrev_zines()"></button>
         <div id="line">
@@ -149,9 +160,9 @@ function insertWidget_zines() {
         </div>
         <button id="tri-right_zines" onclick="goToNext_zines()"></button>
       </div>
-      <p>
-        Zines Line: Sites with original zines and zine resources.
-      </p>
+      <div>
+        <button id="label_zines" onclick="goTo_map()" title="Sites with original zines or resources for zinemaking">Zines</button>
+      </div>
     </div>
 
     <style>
@@ -231,6 +242,39 @@ function insertWidget_zines() {
         height: 20px;
         background: white;
         border-radius: 50%;
+      }
+      #label_zines {
+        margin-top: 10px;
+        width: 100px;
+        height: 30px;
+        border-radius: 15px;
+        background: #0077c0;
+        color: white;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #label_zines:hover {
+        background: black;
+        color: white;
+        cursor: pointer;
+      }
+      #label_map {
+        margin-top: 10px;
+        width: 100px;
+        height: 30px;
+        border-radius: 15px;
+        background: white;
+        color: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #label_map:hover {
+        background: black;
+        color: white;
+        cursor: pointer;
       }
     </style>
   `;
