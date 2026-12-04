@@ -232,6 +232,240 @@ function insertWidget_zines_creativesclub() {
 
 // -----------------------------------------------------------------------------
 
+  ////////////////////
+ // Zines x Poetry //
+////////////////////
+
+class Webring_zines_poetry extends HTMLElement {
+  constructor() {
+    super()
+    this.attachShadow({ mode: "open" })
+    this.shadowRoot.appendChild(template_zines_poetry.content.cloneNode(true));
+  }
+}
+
+let template_zines_poetry = document.createElement("template");
+customElements.define('smallweb-subway-zines_poetry', Webring_zines_poetry);
+insertWidget_zines_poetry();
+
+function insertWidget_zines_poetry() {
+  template_zines_poetry.innerHTML = `
+    <div class="webring_zines_poetry">
+      <h3>The Smallweb Subway</h3>
+      <div>
+        <div class="lines">
+          <div>
+            <button id="tri-left_zines" onclick="goToPrev_zines()"></button>
+            <div id="line_zines">
+            </div>
+            <button id="tri-right_zines" onclick="goToNext_zines()"></button>
+          </div>
+          <div>
+            <button id="tri-left_poetry" onclick="goToPrev_poetry()"></button>
+            <div id="line_poetry">
+            </div>
+            <button id="tri-right_poetry" onclick="goToNext_poetry()"></button>
+          </div>
+        </div>
+        <div class="station">
+          <div id="outer-black">
+            <div id="outer-white">
+              <div id="inner-black">
+                <div id="inner-white"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <button id="label_zines" onclick="goTo_zines()" title="Sites with original zines or resources for zinemaking">ZINES</button>
+        <button id="label_poetry" onclick="goTo_poetry()" title="Sites showcasing original poetry">POETRY</button>
+      </div>
+    </div>
+
+    <style>
+      .webring_zines_poetry {
+        width: 100%;
+        height: auto;
+      }
+      .webring_zines_poetry > div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+      .lines {
+        position: absolute;
+      }
+      .lines > div {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        justify-content: center;
+      }
+      .station {
+        z-index: 1;
+      }
+      h3 {
+        text-align: center;
+        margin-bottom: 10px;
+        padding-top: 10px;
+      }
+      p {
+        text-align: center;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        padding-bottom: 10px;
+      }
+
+      /*********/
+      /* Zines */
+      /*********/
+      #tri-left_zines {
+        width: 0;
+        height: 0;
+        background: none;
+        border-top: 10px solid transparent;
+        border-left: none;
+        border-right: 20px solid #0077c0;
+        border-bottom: 10px solid transparent;
+        outline: none;
+        cursor: pointer;
+      }
+      #tri-left_zines:hover {
+        border-top: 10px solid transparent;
+        border-left: none;
+        border-right: 20px solid black;
+        border-bottom: 10px solid transparent;
+      }
+      #tri-right_zines {
+        width: 0;
+        height: 0;
+        background: none;
+        border-top: 10px solid transparent;
+        border-left: 20px solid #0077c0;
+        border-right: none;
+        border-bottom: 10px solid transparent;
+        cursor: pointer;
+      }
+      #tri-right_zines:hover {
+        border-top: 10px solid transparent;
+        border-left: 20px solid black;
+        border-right: none;
+        border-bottom: 10px solid transparent;
+      }
+      #line_zines {
+        width: 120px;
+        height: 20px;
+        background: #0077c0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      /**********/
+      /* Poetry */
+      /**********/
+
+      #tri-left_poetry {
+        width: 0;
+        height: 0;
+        background: none;
+        border-top: 10px solid transparent;
+        border-left: none;
+        border-right: 20px solid #e51937;
+        border-bottom: 10px solid transparent;
+        outline: none;
+        cursor: pointer;
+      }
+      #tri-left_poetry:hover {
+        border-top: 10px solid transparent;
+        border-left: none;
+        border-right: 20px solid black;
+        border-bottom: 10px solid transparent;
+      }
+      #tri-right_poetry {
+        width: 0;
+        height: 0;
+        background: none;
+        border-top: 10px solid transparent;
+        border-left: 20px solid #e51937;
+        border-right: none;
+        border-bottom: 10px solid transparent;
+        cursor: pointer;
+      }
+      #tri-right_poetry:hover {
+        border-top: 10px solid transparent;
+        border-left: 20px solid black;
+        border-right: none;
+        border-bottom: 10px solid transparent;
+      }
+      #line_poetry {
+        width: 120px;
+        height: 20px;
+        background: #e51937;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      #inner-black {
+        width: 40px;
+        height: 40px;
+        background: black;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #inner-white {
+        width: 20px;
+        height: 20px;
+        background: white;
+        border-radius: 50%;
+      }
+      #label_zines {
+        margin-top: 10px;
+        margin-left: 5px;
+        width: 120px;
+        height: 30px;
+        border-radius: 15px;
+        background: #0077c0;
+        color: black;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #label_zines:hover {
+        background: black;
+        color: white;
+        cursor: pointer;
+      }
+      #label_poetry {
+        margin-top: 10px;
+        margin-right: 5px;
+        width: 120px;
+        height: 30px;
+        border-radius: 15px;
+        background: #e51937;
+        color: black;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #label_poetry:hover {
+        background: black;
+        color: white;
+        cursor: pointer;
+      }
+    </style>
+  `;
+}
+
+// -----------------------------------------------------------------------------
+
   /////////////////////
  // Central Station //
 /////////////////////
