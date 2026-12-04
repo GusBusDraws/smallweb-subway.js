@@ -12,6 +12,7 @@
 - Update widgets to include the line name in a colored button below the graphic and make the title a link to the map
 - Remove widget title links so headers still inherit page style
 - Add Zines x Poetry transfer widget
+- Add Scifi x Comics transfer widget
 
 ## 2026-12-02
 - Add Zines x Creatives Club transfer widget

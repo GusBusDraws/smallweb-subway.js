@@ -1,3 +1,237 @@
+  ////////////////////
+ // Scifi x Comics //
+////////////////////
+
+class Webring_scifi_comics extends HTMLElement {
+  constructor() {
+    super()
+    this.attachShadow({ mode: "open" })
+    this.shadowRoot.appendChild(template_scifi_comics.content.cloneNode(true));
+  }
+}
+
+let template_scifi_comics = document.createElement("template");
+customElements.define('smallweb-subway-scifi_comics', Webring_scifi_comics);
+insertWidget_scifi_comics();
+
+function insertWidget_scifi_comics() {
+  template_scifi_comics.innerHTML = `
+    <div class="webring_scifi_comics">
+      <h3>The Smallweb Subway</h3>
+      <div>
+        <div class="lines">
+          <div>
+            <button id="tri-left_scifi" onclick="goToPrev_scifi()"></button>
+            <div id="line_scifi">
+            </div>
+            <button id="tri-right_scifi" onclick="goToNext_scifi()"></button>
+          </div>
+          <div>
+            <button id="tri-left_comics" onclick="goToPrev_comics()"></button>
+            <div id="line_comics">
+            </div>
+            <button id="tri-right_comics" onclick="goToNext_comics()"></button>
+          </div>
+        </div>
+        <div class="station">
+          <div id="outer-black">
+            <div id="outer-white">
+              <div id="inner-black">
+                <div id="inner-white"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <button id="label_scifi" onclick="goTo_scifi()" title="Sites with original scifi artwork or themes">SCIFI</button>
+        <button id="label_comics" onclick="goTo_comics()" title="Sites with original comics">COMICS</button>
+      </div>
+    </div>
+
+    <style>
+      .webring_scifi_comics {
+        width: 100%;
+        height: auto;
+      }
+      .webring_scifi_comics > div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+      .lines {
+        position: absolute;
+      }
+      .lines > div {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        justify-content: center;
+      }
+      .station {
+        z-index: 1;
+      }
+      h3 {
+        text-align: center;
+        margin-bottom: 10px;
+        padding-top: 10px;
+      }
+      p {
+        text-align: center;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        padding-bottom: 10px;
+      }
+
+      /*********/
+      /* scifi */
+      /*********/
+      #tri-left_scifi {
+        width: 0;
+        height: 0;
+        background: none;
+        border-top: 10px solid transparent;
+        border-left: none;
+        border-right: 20px solid #A1A3A1;
+        border-bottom: 10px solid transparent;
+        outline: none;
+        cursor: pointer;
+      }
+      #tri-left_scifi:hover {
+        border-top: 10px solid transparent;
+        border-left: none;
+        border-right: 20px solid black;
+        border-bottom: 10px solid transparent;
+      }
+      #tri-right_scifi {
+        width: 0;
+        height: 0;
+        background: none;
+        border-top: 10px solid transparent;
+        border-left: 20px solid #A1A3A1;
+        border-right: none;
+        border-bottom: 10px solid transparent;
+        cursor: pointer;
+      }
+      #tri-right_scifi:hover {
+        border-top: 10px solid transparent;
+        border-left: 20px solid black;
+        border-right: none;
+        border-bottom: 10px solid transparent;
+      }
+      #line_scifi {
+        width: 120px;
+        height: 20px;
+        background: #A1A3A1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      /******************/
+      /* Creatives Club */
+      /******************/
+
+      #tri-left_comics {
+        width: 0;
+        height: 0;
+        background: none;
+        border-top: 10px solid transparent;
+        border-left: none;
+        border-right: 20px solid #f7941d;
+        border-bottom: 10px solid transparent;
+        outline: none;
+        cursor: pointer;
+      }
+      #tri-left_comics:hover {
+        border-top: 10px solid transparent;
+        border-left: none;
+        border-right: 20px solid black;
+        border-bottom: 10px solid transparent;
+      }
+      #tri-right_comics {
+        width: 0;
+        height: 0;
+        background: none;
+        border-top: 10px solid transparent;
+        border-left: 20px solid #f7941d;
+        border-right: none;
+        border-bottom: 10px solid transparent;
+        cursor: pointer;
+      }
+      #tri-right_comics:hover {
+        border-top: 10px solid transparent;
+        border-left: 20px solid black;
+        border-right: none;
+        border-bottom: 10px solid transparent;
+      }
+      #line_comics {
+        width: 120px;
+        height: 20px;
+        background: #f7941d;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      #inner-black {
+        width: 40px;
+        height: 40px;
+        background: black;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #inner-white {
+        width: 20px;
+        height: 20px;
+        background: white;
+        border-radius: 50%;
+      }
+      #label_scifi {
+        margin-top: 10px;
+        margin-left: 5px;
+        width: 120px;
+        height: 30px;
+        border-radius: 15px;
+        background: #A1A3A1;
+        color: black;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #label_scifi:hover {
+        background: black;
+        color: white;
+        cursor: pointer;
+      }
+      #label_comics {
+        margin-top: 10px;
+        margin-right: 5px;
+        width: 120px;
+        height: 30px;
+        border-radius: 15px;
+        background: #f7941d;
+        color: black;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #label_comics:hover {
+        background: black;
+        color: white;
+        cursor: pointer;
+      }
+    </style>
+  `;
+}
+
+// -----------------------------------------------------------------------------
+
   ////////////////////////////
  // Zines x Creatives Club //
 ////////////////////////////
