@@ -171,7 +171,7 @@ function insertWidget_poetry() {
         <button id="tri-right_poetry" onclick="goToNext_poetry()"></button>
       </div>
       <div>
-        <button id="label_poetry" onclick="goTo_scifi()" title="Sites showcasing original poetry.">Poetry</button>
+        <button id="label_poetry" onclick="goTo_poetry()" title="Sites showcasing original poetry.">Poetry</button>
       </div>
     </div>
 
