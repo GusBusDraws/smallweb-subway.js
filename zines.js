@@ -138,14 +138,14 @@ function goToNext_zines() {
 
 function goTo_zines() {
   // The leading '//' treats the link as an external site, even without "https:"
-  window.open('//gusbus.space/smallweb-subway/zines')
+  window.open('//gusbus.space/smallweb-subway/')
 }
 
         // <button id="label_map" onclick="goTo_map()">View Map</button>
 function insertWidget_zines() {
   template_zines.innerHTML = `
     <div class="webring_zines">
-      <h3><a href="//gusbus.space/smallweb-subway" target="_blank">The Smallweb Subway</a></h3>
+      <h3>The Smallweb Subway</h3>
       <div>
         <button id="tri-left_zines" onclick="goToPrev_zines()"></button>
         <div id="line">
@@ -156,7 +156,7 @@ function insertWidget_zines() {
         <button id="tri-right_zines" onclick="goToNext_zines()"></button>
       </div>
       <div>
-        <button id="label_zines" onclick="goTo_zines()" title="Sites with original zines or resources for zinemaking">Zines</button>
+        <button id="label_zines" onclick="goTo_zines()" title="Sites with original zines or resources for zinemaking">ZINES</button>
       </div>
     </div>
 
@@ -240,7 +240,7 @@ function insertWidget_zines() {
       }
       #label_zines {
         margin-top: 10px;
-        width: 100px;
+        width: 120px;
         height: 30px;
         border-radius: 15px;
         background: #0077c0;

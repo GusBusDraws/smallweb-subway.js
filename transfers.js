@@ -17,7 +17,7 @@ insertWidget_zines_creativesclub();
 function insertWidget_zines_creativesclub() {
   template_zines_creativesclub.innerHTML = `
     <div class="webring_zines_creativesclub">
-      <h3><a href="//gusbus.space/smallweb-subway" target="_blank">The Smallweb Subway</a></h3>
+      <h3>The Smallweb Subway</h3>
       <div>
         <div class="lines">
           <div>
@@ -44,8 +44,8 @@ function insertWidget_zines_creativesclub() {
         </div>
       </div>
       <div>
-        <button id="label_creativesclub" onclick="goTo_creativesclub()" title="Sites of members of Creatives Club, a local art club with chapters in Colorado and Washington, DC">Creatives Club</button>
-        <button id="label_zines" onclick="goTo_zines()" title="Sites with original zines or resources for zinemaking">Zines</button>
+        <button id="label_zines" onclick="goTo_zines()" title="Sites with original zines or resources for zinemaking">ZINES</button>
+        <button id="label_creativesclub" onclick="goTo_creativesclub()" title="Sites of members of Creatives Club, a local art club with chapters in Colorado and Washington, DC">CREATIVES CLUB</button>
       </div>
     </div>
 
@@ -193,7 +193,7 @@ function insertWidget_zines_creativesclub() {
       #label_zines {
         margin-top: 10px;
         margin-left: 5px;
-        width: 100px;
+        width: 120px;
         height: 30px;
         border-radius: 15px;
         background: #0077c0;
@@ -211,7 +211,7 @@ function insertWidget_zines_creativesclub() {
       #label_creativesclub {
         margin-top: 10px;
         margin-right: 5px;
-        width: 100px;
+        width: 120px;
         height: 30px;
         border-radius: 15px;
         background: #fad447;

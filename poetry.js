@@ -154,13 +154,13 @@ function goToNext_poetry() {
 
 function goTo_poetry() {
   // The leading '//' treats the link as an external site, even without "https:"
-  window.open('//gusbus.space/smallweb-subway/poetry')
+  window.open('//gusbus.space/smallweb-subway/')
 }
 
 function insertWidget_poetry() {
   template_poetry.innerHTML = `
     <div class="webring_poetry">
-      <h3><a href="//gusbus.space/smallweb-subway" target="_blank">The Smallweb Subway</a></h3>
+      <h3>The Smallweb Subway</h3>
       <div>
         <button id="tri-left_poetry" onclick="goToPrev_poetry()"></button>
         <div id="line">
@@ -171,7 +171,7 @@ function insertWidget_poetry() {
         <button id="tri-right_poetry" onclick="goToNext_poetry()"></button>
       </div>
       <div>
-        <button id="label_poetry" onclick="goTo_poetry()" title="Sites showcasing original poetry.">Poetry</button>
+        <button id="label_poetry" onclick="goTo_poetry()" title="Sites showcasing original poetry.">POETRY</button>
       </div>
     </div>
 
@@ -255,7 +255,7 @@ function insertWidget_poetry() {
       }
       #label_poetry {
         margin-top: 10px;
-        width: 100px;
+        width: 120px;
         height: 30px;
         border-radius: 15px;
         background: #e51937;

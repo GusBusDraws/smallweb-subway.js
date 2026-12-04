@@ -149,7 +149,7 @@ function goTo_scifi() {
 function insertWidget_scifi() {
   template_scifi.innerHTML = `
     <div class="webring_scifi">
-      <h3><a href="//gusbus.space/smallweb-subway" target="_blank">The Smallweb Subway</a></h3>
+      <h3>The Smallweb Subway</h3>
       <div>
         <button id="tri-left_scifi" onclick="goToPrev_scifi()"></button>
         <div id="line">
@@ -160,7 +160,7 @@ function insertWidget_scifi() {
         <button id="tri-right_scifi" onclick="goToNext_scifi()"></button>
       </div>
       <div>
-        <button id="label_scifi" onclick="goTo_scifi()">Scifi</button>
+        <button id="label_scifi" onclick="goTo_scifi()">SCIFI</button>
       </div>
     </div>
 
@@ -244,7 +244,7 @@ function insertWidget_scifi() {
       }
       #label_scifi {
         margin-top: 10px;
-        width: 100px;
+        width: 120px;
         height: 30px;
         border-radius: 15px;
         background: #A1A3A1;
