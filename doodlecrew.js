@@ -153,13 +153,13 @@ function goToNext_doodlecrew() {
 
 function goTo_doodlecrew() {
   // The leading '//' treats the link as an external site, even without "https:"
-  window.open('//gusbus.space/smallweb-subway/doodlecrew')
+  window.open('//gusbus.space/smallweb-subway/')
 }
 
 function insertWidget_doodlecrew() {
   template_doodlecrew.innerHTML = `
     <div class="webring_doodlecrew">
-      <h3><a href="//gusbus.space/smallweb-subway" target="_blank">The Smallweb Subway</a></h3>
+      <h3>The Smallweb Subway</h3>
       <div>
         <button id="tri-left" onclick="goToPrev_doodlecrew()"></button>
         <div id="line">
@@ -170,7 +170,7 @@ function insertWidget_doodlecrew() {
         <button id="tri-right" onclick="goToNext_doodlecrew()"></button>
       </div>
       <div>
-        <button id="label_doodlecrew" onclick="goTo_doodlecrew()" title="Miscellaneous artists' sites and sites of members of the Doodle Crew Discord server">Artists</button>
+        <button id="label_doodlecrew" onclick="goTo_doodlecrew()" title="Miscellaneous artists' sites and sites of members of the Doodle Crew Discord server">ARTISTS</button>
       </div>
     </div>
 
@@ -254,7 +254,7 @@ function insertWidget_doodlecrew() {
       }
       #label_doodlecrew {
         margin-top: 10px;
-        width: 100px;
+        width: 120px;
         height: 30px;
         border-radius: 15px;
         background: #25b233;

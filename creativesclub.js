@@ -157,7 +157,7 @@ function goTo_creativesclub() {
 function insertWidget_creativesclub() {
   template_creativesclub.innerHTML = `
     <div class="webring_creativesclub">
-      <h3><a href="//gusbus.space/smallweb-subway" target="_blank">The Smallweb Subway</a></h3>
+      <h3>The Smallweb Subway</h3>
       <div>
         <button id="tri-left_creativesclub" onclick="goToPrev_creativesclub()"></button>
         <div id="line">
@@ -168,7 +168,7 @@ function insertWidget_creativesclub() {
         <button id="tri-right_creativesclub" onclick="goToNext_creativesclub()"></button>
       </div>
       <div>
-        <button id="label_creativesclub" onclick="goTo_creativesclub()" title="Sites of members of Creatives Club, a local art club with chapters in Colorado and Washington, DC">Creatives Club</button>
+        <button id="label_creativesclub" onclick="goTo_creativesclub()" title="Sites of members of Creatives Club, a local art club with chapters in Colorado and Washington, DC">CREATIVES CLUB</button>
       </div>
     </div>
 
@@ -252,7 +252,7 @@ function insertWidget_creativesclub() {
       }
       #label_creativesclub {
         margin-top: 10px;
-        width: 100px;
+        width: 120px;
         height: 30px;
         border-radius: 15px;
         background: #fad447;
