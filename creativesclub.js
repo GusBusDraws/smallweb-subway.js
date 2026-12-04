@@ -149,10 +149,15 @@ function goToNext_creativesclub() {
   }
 }
 
+function goTo_creativesclub() {
+  // The leading '//' treats the link as an external site, even without "https:"
+  window.open('//gusbus.space/smallweb-subway/creativesclub')
+}
+
 function insertWidget_creativesclub() {
   template_creativesclub.innerHTML = `
     <div class="webring_creativesclub">
-      <h3>The Smallweb Subway</h3>
+      <h3><a href="//gusbus.space/smallweb-subway" target="_blank">The Smallweb Subway</a></h3>
       <div>
         <button id="tri-left_creativesclub" onclick="goToPrev_creativesclub()"></button>
         <div id="line">
@@ -162,9 +167,9 @@ function insertWidget_creativesclub() {
         </div>
         <button id="tri-right_creativesclub" onclick="goToNext_creativesclub()"></button>
       </div>
-      <p>
-        Creatives Club Line: Sites of Creatives Club members.
-      </p>
+      <div>
+        <button id="label_creativesclub" onclick="goTo_creativesclub()" title="Sites of members of Creatives Club, a local art club with chapters in Colorado and Washington, DC">Creatives Club</button>
+      </div>
     </div>
 
     <style>
@@ -244,6 +249,23 @@ function insertWidget_creativesclub() {
         height: 20px;
         background: white;
         border-radius: 50%;
+      }
+      #label_creativesclub {
+        margin-top: 10px;
+        width: 100px;
+        height: 30px;
+        border-radius: 15px;
+        background: #fad447;
+        color: black;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #label_creativesclub:hover {
+        background: black;
+        color: white;
+        cursor: pointer;
       }
     </style>
   `;

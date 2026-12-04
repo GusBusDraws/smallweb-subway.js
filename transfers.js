@@ -17,7 +17,7 @@ insertWidget_zines_creativesclub();
 function insertWidget_zines_creativesclub() {
   template_zines_creativesclub.innerHTML = `
     <div class="webring_zines_creativesclub">
-      <h3>The Smallweb Subway</h3>
+      <h3><a href="//gusbus.space/smallweb-subway" target="_blank">The Smallweb Subway</a></h3>
       <div>
         <div class="lines">
           <div>
@@ -43,9 +43,10 @@ function insertWidget_zines_creativesclub() {
           </div>
         </div>
       </div>
-      <p>
-        Zines & Creatives Club Lines
-      </p>
+      <div>
+        <button id="label_creativesclub" onclick="goTo_creativesclub()" title="Sites of members of Creatives Club, a local art club with chapters in Colorado and Washington, DC">Creatives Club</button>
+        <button id="label_zines" onclick="goTo_zines()" title="Sites with original zines or resources for zinemaking">Zines</button>
+      </div>
     </div>
 
     <style>
@@ -188,6 +189,42 @@ function insertWidget_zines_creativesclub() {
         height: 20px;
         background: white;
         border-radius: 50%;
+      }
+      #label_zines {
+        margin-top: 10px;
+        margin-left: 5px;
+        width: 100px;
+        height: 30px;
+        border-radius: 15px;
+        background: #0077c0;
+        color: black;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #label_zines:hover {
+        background: black;
+        color: white;
+        cursor: pointer;
+      }
+      #label_creativesclub {
+        margin-top: 10px;
+        margin-right: 5px;
+        width: 100px;
+        height: 30px;
+        border-radius: 15px;
+        background: #fad447;
+        color: black;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #label_creativesclub:hover {
+        background: black;
+        color: white;
+        cursor: pointer;
       }
     </style>
   `;

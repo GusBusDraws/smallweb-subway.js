@@ -196,10 +196,15 @@ function goToNext_comics() {
   }
 }
 
+function goTo_comics() {
+  // The leading '//' treats the link as an external site, even without "https:"
+  window.open('//gusbus.space/smallweb-subway/comics')
+}
+
 function insertWidget_comics() {
   template_comics.innerHTML = `
     <div class="webring_comics">
-      <h3>The Smallweb Subway</h3>
+      <h3><a href="//gusbus.space/smallweb-subway" target="_blank">The Smallweb Subway</a></h3>
       <div>
         <button id="tri-left_comics" onclick="goToPrev_comics()"></button>
         <div id="line">
@@ -209,9 +214,9 @@ function insertWidget_comics() {
         </div>
         <button id="tri-right_comics" onclick="goToNext_comics()"></button>
       </div>
-      <p>
-        Comics Line: Sites with original comics.
-      </p>
+      <div>
+        <button id="label_comics" onclick="goTo_comics()" title="Sites with original comics">Comics</button>
+      </div>
     </div>
 
     <style>
@@ -291,6 +296,23 @@ function insertWidget_comics() {
         height: 20px;
         background: white;
         border-radius: 50%;
+      }
+      #label_comics {
+        margin-top: 10px;
+        width: 100px;
+        height: 30px;
+        border-radius: 15px;
+        background: #f7941d;
+        color: black;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #label_comics:hover {
+        background: black;
+        color: white;
+        cursor: pointer;
       }
     </style>
   `;
